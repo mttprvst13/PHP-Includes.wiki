@@ -10,4 +10,11 @@ That will return an array that has numbers as the keys at first. The number has 
 `echo $select[0]['name];`
 That might echo the person's name. So you could make a forum that takes the rows of the topics from your table and do something like this:
 
-    test
+    foreach($select as &k => $l){
+        echo 'Topic name: ' . $l['name'] . '<br />';
+    }
+and you might get an output like:
+
+Running slow...
+Bug - Insta kill
+Update - Fixed website!
