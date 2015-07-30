@@ -7,7 +7,6 @@
 `// host`
 `$host = ($_SERVER['HTTP_HOST'] == 'localhost' ? 'localhost' : 'coolhosting.net'); // The host for your databse`
 `$host2 = ($_SERVER['HTTP_HOST'] == 'localhost' ? '/home/me/www/folder/' : '/home/user14223/www/htdocs/'); //The folder on your webserver`
-
 `$wsite = 'MW'; // Your website(used in errors)`
 `$wsitename = 'MyWebsite'; // The name of your website`
 `// database`
