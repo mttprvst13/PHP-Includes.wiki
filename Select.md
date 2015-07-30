@@ -15,6 +15,6 @@ That might echo the person's name. So you could make a forum that takes the rows
     }
 and you might get an output like:
 
-Running slow...
-Bug - Insta kill
-Update - Fixed website!
+Running slow...\n
+Bug - Insta kill\n
+Update - Fixed website!\n
